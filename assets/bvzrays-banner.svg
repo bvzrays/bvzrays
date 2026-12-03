@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">bvzrays — profile banner</title>
+<desc id="desc">A deep navy animated banner with a blue-violet glow, orbiting particles, and the name bvzrays.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D1B"/><stop offset="1" stop-color="#111A31"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#73D7FF"/><stop offset=".55" stop-color="#89A7FF"/><stop offset="1" stop-color="#C59BFF"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#4A8CFF" stop-opacity=".3"/><stop offset="1" stop-color="#4A8CFF" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A6C7FF" stroke-opacity=".055"/></pattern>
+  <filter id="softGlow" x="-.3" y="-.5" width="1.6" height="2"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="28" fill="url(#background)"/>
+<rect width="1200" height="320" rx="28" fill="url(#grid)"/>
+<ellipse cx="990" cy="150" rx="255" ry="210" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#8AB9FF" stroke-opacity=".22"/>
+<path d="M0 262H1200" stroke="#8AB9FF" stroke-opacity=".14"/>
+<text x="88" y="93" fill="#9BB5D9" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="600" letter-spacing="5">HELLO, I'M</text>
+<text x="82" y="196" fill="url(#name)" filter="url(#softGlow)" font-family="Inter,Segoe UI,sans-serif" font-size="82" font-weight="750" letter-spacing="-3">bvzrays</text>
+<path d="M90 221H470" stroke="url(#name)" stroke-width="2" stroke-linecap="round" stroke-dasharray="380" stroke-dashoffset="380"><animate attributeName="stroke-dashoffset" from="380" to="0" dur="1.6s" fill="freeze"/></path>
+<text x="90" y="260" fill="#D0D9EC" font-family="Inter,Segoe UI,sans-serif" font-size="15" letter-spacing="2">C++  /  PYTHON  /  ALWAYS LEARNING</text>
+<g transform="translate(985 153)" fill="none" stroke-linecap="round">
+  <circle r="82" stroke="#8FB8FF" stroke-opacity=".16"/>
+  <circle r="62" stroke="#8FB8FF" stroke-opacity=".12" stroke-dasharray="2 9"/>
+  <path d="M-106 0H106M0-106V106" stroke="#8FB8FF" stroke-opacity=".1"/>
+  <circle r="36" fill="#0C1426" stroke="#85B9FF" stroke-opacity=".35"/>
+  <circle r="5" fill="#8BE0FF" stroke="none"><animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#B39CFF" stroke="none"><animateMotion dur="9s" repeatCount="indefinite" path="M 0,-82 A 82,82 0 1 1 0,82 A 82,82 0 1 1 0,-82"/></circle>
+  <circle r="3" fill="#72D9FF" stroke="none"><animateMotion dur="13s" repeatCount="indefinite" path="M 0,62 A 62,62 0 1 0 0,-62 A 62,62 0 1 0 0,62"/></circle>
+</g>
+<text x="1110" y="286" text-anchor="end" fill="#8496B7" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2">BVZRAYS / PROFILE</text>
+</svg>
