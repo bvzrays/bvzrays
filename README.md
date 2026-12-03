@@ -1,67 +1,45 @@
 <div align="center">
-<img width="2101" height="656" alt="image" src="https://github.com/user-attachments/assets/9b5b1f47-41c1-409f-bb10-d73954badc9c" />
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=70B5FF&center=true&vCenter=true&width=800&height=50&lines=WELCOME+TO+MY+PAGE;STUDYING+C%2B%2B+%26+PYTHON" alt="Typing SVG" />
-</p>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake.svg">
-</picture>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=70B5FF" /> 
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=c%2B%2B&logoColor=70B5FF" />
-</p>
+  <img src="https://raw.githubusercontent.com/bvzrays/bvzrays/main/assets/bvzrays-banner.svg" alt="bvzrays profile banner" width="100%" />
+  <br />
+  <img src="https://raw.githubusercontent.com/bvzrays/bvzrays/main/assets/bvzrays-terminal.svg" alt="bvzrays terminal intro" width="100%" />
 </div>
 
-<br/>
-
-<img decoding="async" align="right" src="https://github.com/user-attachments/assets/bd0b4fdf-620e-49ff-8d0d-c11acc6ad847" width="26%" style="background: transparent !important; margin-left: -50px; margin-right: 40px; position: relative; z-index: 1;" />
-
-<p align="left" style="max-width: 650px; margin-left: auto; margin-right: 180px;">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=bvzrays&show_icons=true&theme=default&bg_color=0D1117&title_color=70B5FF&text_color=FFFFFF&icon_color=70B5FF&hide_border=true&count_private=true" style="background: transparent !important;" />
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bvzrays&layout=compact&theme=default&bg_color=0D1117&title_color=70B5FF&text_color=FFFFFF&hide_border=true&langs_count=6" style="background: transparent !important;" />
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=c%2B%2B&logoColor=83CFFF" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=83CFFF" alt="Python" />
 </p>
 
-<br clear="right" />
+<p align="center">
+  <a href="https://github.com/bvzrays"><img src="https://img.shields.io/badge/GitHub-bvzrays-111827?style=flat-square&logo=github&logoColor=83CFFF" alt="GitHub bvzrays" /></a>
+  <a href="mailto:bvzrays@gmail.com"><img src="https://img.shields.io/badge/Email-bvzrays%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=83CFFF" alt="Email" /></a>
+</p>
 
-<br/>
+## Contribution activity
 
-<div align="center">
-  <img width="850" src="https://github-readme-activity-graph.vercel.app/graph?username=bvzrays&theme=react-dark&bg_color=0D1117&color=70B5FF&line=70B5FF&point=FFFFFF&hide_border=true" style="background: transparent !important;" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake.svg" />
+    <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/bvzrays/bvzrays/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
-<br/>
-
-<div align="center">
-
----
-
-### 📬 CONTACT ME
+## Contact
 
 <p align="center">
   <a href="tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=1372627285">
-    <img src="https://img.shields.io/badge/QQ-1372627285-000000?style=for-the-badge&logo=tencent-qq&logoColor=70B5FF" />
+    <img src="https://img.shields.io/badge/QQ-1372627285-111827?style=for-the-badge&logo=tencent-qq&logoColor=83CFFF" alt="QQ 1372627285" />
   </a>
   <a href="mailto:bvzrays@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-BVZRAYS-000000?style=for-the-badge&logo=gmail&logoColor=70B5FF" />
+    <img src="https://img.shields.io/badge/Gmail-bvzrays-111827?style=for-the-badge&logo=gmail&logoColor=83CFFF" alt="Gmail" />
   </a>
   <a href="https://afdian.com/a/bvzrays">
-    <img src="https://img.shields.io/badge/爱发电-赞助我-000000?style=for-the-badge&logo=buymeacoffee&logoColor=70B5FF" />
+    <img src="https://img.shields.io/badge/Afdian-Support-111827?style=for-the-badge&logo=buymeacoffee&logoColor=83CFFF" alt="Support on Afdian" />
   </a>
 </p>
 
-<br/>
-
-<a href="https://afdian.com/a/bvzrays1372627285" target="_blank">
-  <img width="300" alt="爱发电赞助卡片" src="https://github.com/user-attachments/assets/f1671b95-fd87-4c73-a5ae-3f04cb627fd7" style="border-radius: 12px; border: 1px solid #70B5FF33;" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://afdian.com/a/bvzrays1372627285">
+    <img width="300" alt="Support bvzrays on Afdian" src="https://github.com/user-attachments/assets/f1671b95-fd87-4c73-a5ae-3f04cb627fd7" />
+  </a>
+</p>
