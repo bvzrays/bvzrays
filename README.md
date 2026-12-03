@@ -1,8 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/bvzrays/bvzrays/main/assets/bvzrays-banner.svg" alt="bvzrays profile banner" width="100%" />
   <br />
-  <img src="https://raw.githubusercontent.com/bvzrays/bvzrays/main/assets/bvzrays-terminal.svg" alt="bvzrays terminal intro" width="100%" />
-</div>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=c%2B%2B&logoColor=83CFFF" alt="C++" />
