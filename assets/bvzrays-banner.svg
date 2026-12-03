@@ -190,12 +190,12 @@
   </g>
 
   <!-- The handle sits calmly in the negative space. -->
-  <text x="62" y="274" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="78" font-weight="300"
-        letter-spacing="2.8" fill="none" stroke="#fff" stroke-width="3" paint-order="stroke" filter="url(#whiteGlow)" aria-hidden="true">bvzrays
+  <text x="50" y="278" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="92" font-weight="300"
+        letter-spacing="2.4" fill="none" stroke="#fff" stroke-width="3" paint-order="stroke" filter="url(#whiteGlow)" aria-hidden="true">bvzrays
     <animate attributeName="stroke-width" values="2;5;2" dur="7s" repeatCount="indefinite"/>
   </text>
-  <text x="62" y="274" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="78" font-weight="300"
-        letter-spacing="2.8" fill="#fff">bvzrays</text>
+  <text x="50" y="278" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="92" font-weight="300"
+        letter-spacing="2.4" fill="#fff">bvzrays</text>
   <circle cx="414" cy="244" r="2.5" fill="#fff">
     <animateMotion dur="9s" repeatCount="indefinite" path="M0 30 C12 12 18 -8 0 -23"/>
     
