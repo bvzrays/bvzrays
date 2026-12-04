@@ -2,24 +2,24 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" 
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Snake Wallpaper
+      - name: Generate monochrome contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=black&color_dots=%23f4f4f4,%23dedede,%23bcbcbc,%23949494,%236b6b6b
+            dist/github-snake-dark.svg?color_snake=white&color_dots=%231e1e1e,%233c3c3c,%235f5f5f,%23888888,%23b6b6b6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push to GitHub Pages
+      - name: Publish contribution snake
         uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
