@@ -5,14 +5,6 @@
 
 ---
 
-## Selected projects
-
-- **[Forza Painter FH6](https://github.com/bvzrays/forza-painter-fh6)**  
-  GPU-accelerated vinyl artwork generation and import tools for Forza Horizon 6.
-
-- **[AstrBot Chat Console](https://github.com/bvzrays/astrbot_plugin_chat_console)**  
-  A WebUI plugin for multi-adapter chats, unread and @ reminders, and message replies.
-
 ## Contribution trail
 
 <div align="center">
@@ -23,12 +15,18 @@
   </picture>
 </div>
 
+## Support my work
+
+<div align="center">
+  <a href="https://afdian.com/a/bvzrays">
+    <img src="https://raw.githubusercontent.com/bvzrays/bvzrays/main/assets/afdian-card.png" alt="Support bvzrays on Afdian" width="360" />
+  </a>
+</div>
+
 ## Contact
 
 <div align="center">
   <a href="mailto:bvzrays@gmail.com">EMAIL</a>
   &nbsp;·&nbsp;
   <a href="tencent://AddContact/?fromId=45&amp;fromSubId=1&amp;subcmd=all&amp;uin=1372627285">QQ</a>
-  &nbsp;·&nbsp;
-  <a href="https://afdian.com/a/bvzrays">AFDIAN</a>
 </div>
